@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "status": "DEGRADED",
-  "last_attempt_at": "2026-12-20T15:25:30.921271+00:00",
-  "run_id": "50643540138-1",
+  "last_attempt_at": "2026-12-21T19:23:49.041386+00:00",
+  "run_id": "50879728205-1",
   "sources": [
     {
       "id": "mistral-official-careers",
       "source_url": "https://mistral.ai/careers/",
       "status": "OBSERVED",
-      "records": 294,
-      "change_events": 0,
-      "raw_sha256": "ca166d9b87a8eda550c1a5ffe8d4246753324ffb0a97ee0e2bd2bc37450cdfc1",
+      "records": 292,
+      "change_events": 3,
+      "raw_sha256": "aa1005a6c7d1e6bf7ed99407703a827d2f28e5717a219185bc0c08d8509d151c",
       "enrollment_baseline": false,
-      "canada_location_candidates": 9,
-      "scope_held_candidates": 9,
+      "canada_location_candidates": 10,
+      "scope_held_candidates": 10,
       "coverage": "CURRENT_PUBLISHED_BOARD_NOT_COMPANY_WIDE_ABSENCE",
-      "last_success_at": "2026-12-20T15:25:03.912582+00:00"
+      "last_success_at": "2026-12-21T19:23:20.895843+00:00"
     },
     {
       "id": "mistral-official-news",
@@ -28,7 +28,7 @@
       "canada_location_candidates": 0,
       "scope_held_candidates": 0,
       "coverage": "BOUNDED_PAGE_OR_FEED_WINDOW_NOT_ABSENCE_PROOF",
-      "last_success_at": "2026-12-20T15:25:04.864379+00:00"
+      "last_success_at": "2026-12-21T19:23:21.855407+00:00"
     },
     {
       "id": "montreal-international-news",
@@ -36,12 +36,12 @@
       "status": "OBSERVED",
       "records": 12,
       "change_events": 0,
-      "raw_sha256": "e7e0e2774ad3a36bf417ec5b4ad9c26326b1428d121f88ea9e6fa797078ef2d6",
+      "raw_sha256": "f2d2993f1027f92ac6f8faa8eb8beb2dee2d7247f2c054b3f8c7632d05a699cb",
       "enrollment_baseline": false,
       "canada_location_candidates": 11,
       "scope_held_candidates": 1,
       "coverage": "BOUNDED_PAGE_OR_FEED_WINDOW_NOT_ABSENCE_PROOF",
-      "last_success_at": "2026-12-20T15:25:09.838490+00:00"
+      "last_success_at": "2026-12-21T19:23:28.037555+00:00"
     },
     {
       "id": "mistral-montreal-announcement",
@@ -49,12 +49,12 @@
       "status": "OBSERVED",
       "records": 1,
       "change_events": 0,
-      "raw_sha256": "c719ea9996ca73e468306fd130d2fb611d307465db09d69c80a6fb0a9725d0c1",
+      "raw_sha256": "f0950524cc41fae3cbaf57c198b5acdc3dd4fa5779f9a3aedeec96119653a3d3",
       "enrollment_baseline": false,
       "canada_location_candidates": 1,
       "scope_held_candidates": 0,
       "coverage": "BOUNDED_PAGE_OR_FEED_WINDOW_NOT_ABSENCE_PROOF",
-      "last_success_at": "2026-12-20T15:25:12.454446+00:00"
+      "last_success_at": "2026-12-21T19:23:30.948638+00:00"
     },
     {
       "id": "gd-montreal-announcement",
@@ -62,12 +62,12 @@
       "status": "OBSERVED",
       "records": 1,
       "change_events": 0,
-      "raw_sha256": "bcc92c1e825755e5c8bd64c792a096098aaad046d39b245d68e5226f488dc830",
+      "raw_sha256": "a0a18929e2e9215dae34fe7e39b23d7c753bba3535b0854c7c9d49e1ea8a9ed5",
       "enrollment_baseline": false,
       "canada_location_candidates": 1,
       "scope_held_candidates": 0,
       "coverage": "BOUNDED_PAGE_OR_FEED_WINDOW_NOT_ABSENCE_PROOF",
-      "last_success_at": "2026-12-20T15:25:14.917788+00:00"
+      "last_success_at": "2026-12-21T19:23:33.910853+00:00"
     },
     {
       "id": "adyen-payments-membership",
@@ -75,25 +75,25 @@
       "status": "OBSERVED",
       "records": 1,
       "change_events": 0,
-      "raw_sha256": "c9083619989c244f776db8b1e0b2723231736668e1c43c9dca03f84a47fcf3ff",
+      "raw_sha256": "acb30bbb80325b26c39fc9cc75dd3b015f877d025e5d1a4ff58ad871bf38a7f1",
       "enrollment_baseline": false,
       "canada_location_candidates": 1,
       "scope_held_candidates": 0,
       "coverage": "BOUNDED_PAGE_OR_FEED_WINDOW_NOT_ABSENCE_PROOF",
-      "last_success_at": "2026-12-20T15:25:16.426861+00:00"
+      "last_success_at": "2026-12-21T19:23:35.327286+00:00"
     },
     {
       "id": "deepl-official-careers",
       "source_url": "https://www.deepl.com/en/careers",
       "status": "OBSERVED",
-      "records": 6,
-      "change_events": 0,
-      "raw_sha256": "65203ba52e61cfcf7c7d57806b1e978d0e9133c141a4ec8b08b6c07d32a1c22e",
+      "records": 7,
+      "change_events": 1,
+      "raw_sha256": "a2e2dc23a4229d921e230864b49bc440e6b2fb2ed333d0f1262edd67114ddb31",
       "enrollment_baseline": false,
       "canada_location_candidates": 0,
       "scope_held_candidates": 0,
       "coverage": "CURRENT_PUBLISHED_BOARD_NOT_COMPANY_WIDE_ABSENCE",
-      "last_success_at": "2026-12-20T15:25:18.786505+00:00"
+      "last_success_at": "2026-12-21T19:23:37.617726+00:00"
     },
     {
       "id": "pleo-official-careers",
@@ -111,12 +111,12 @@
       "status": "OBSERVED",
       "records": 1,
       "change_events": 0,
-      "raw_sha256": "6e74ac581f30cc48a103c709a2fd4bc3ee86cd884abf80ade07473264c8be578",
+      "raw_sha256": "54c109ea4cba0e62585881d379fda8d8be7a7bad7385142891487e25057acf1d",
       "enrollment_baseline": false,
       "canada_location_candidates": 1,
       "scope_held_candidates": 0,
       "coverage": "BOUNDED_PAGE_OR_FEED_WINDOW_NOT_ABSENCE_PROOF",
-      "last_success_at": "2026-12-20T15:25:22.955021+00:00"
+      "last_success_at": "2026-12-21T19:23:41.370751+00:00"
     },
     {
       "id": "accenture-stcatharines-current",
@@ -134,12 +134,12 @@
       "status": "OBSERVED",
       "records": 1,
       "change_events": 0,
-      "raw_sha256": "c640592c4827448172766e765653a878946e06a4d839fffb395629dc166ccf52",
+      "raw_sha256": "1d707887ef834807de4d5da02d050276daa24af1397bc9cc25cd8312a8275aff",
       "enrollment_baseline": false,
       "canada_location_candidates": 1,
       "scope_held_candidates": 0,
       "coverage": "BOUNDED_PAGE_OR_FEED_WINDOW_NOT_ABSENCE_PROOF",
-      "last_success_at": "2026-12-20T15:25:27.601005+00:00"
+      "last_success_at": "2026-12-21T19:23:45.709343+00:00"
     },
     {
       "id": "cellcentric-supplier-current",
@@ -152,7 +152,7 @@
       "canada_location_candidates": 1,
       "scope_held_candidates": 0,
       "coverage": "BOUNDED_PAGE_OR_FEED_WINDOW_NOT_ABSENCE_PROOF",
-      "last_success_at": "2026-12-20T15:25:29.134458+00:00"
+      "last_success_at": "2026-12-21T19:23:47.272113+00:00"
     },
     {
       "id": "roquette-locations-current",
@@ -160,20 +160,20 @@
       "status": "OBSERVED",
       "records": 1,
       "change_events": 0,
-      "raw_sha256": "7fc47d9ceb8dd83c7f9fc7946221d805657d6f0e60220eb2a05b2b891af248a3",
+      "raw_sha256": "a44b5ff5446134693f40ac7fe54f73166c4cce22bf3c286818eeeb4a687007f9",
       "enrollment_baseline": false,
       "canada_location_candidates": 1,
       "scope_held_candidates": 0,
       "coverage": "BOUNDED_PAGE_OR_FEED_WINDOW_NOT_ABSENCE_PROOF",
-      "last_success_at": "2026-12-20T15:25:30.911424+00:00"
+      "last_success_at": "2026-12-21T19:23:49.027265+00:00"
     }
   ],
   "successful_days": 5,
   "consecutive_successful_days": 0,
   "operational_target_days": 14,
   "operational_target_met": false,
-  "retained_observation_count": 684,
-  "review_only_change_count": 785,
+  "retained_observation_count": 687,
+  "review_only_change_count": 789,
   "operational_source_count": 13,
   "reliability_scope": "CURRENT_SOURCE_SET_ONLY",
   "public_alert_count": 0,
